@@ -37,7 +37,7 @@ Login : [**lperroti**](https://profile.intra.42.fr/users/lperroti)
 
 | Projet | Stack | Score | Description | Validé | Repo |
 | :--- | :--- | :---: | :--- | :---: | :---: |
-| ft_linear_regression | Python | en cours | Régression linéaire par descente de gradient | — | [lien](https://github.com/Elnop/ft_linear_regression) |
+| ft_linear_regression | Python | 125 | Régression linéaire par descente de gradient | déc. 2026 | [lien](https://github.com/Elnop/ft_linear_regression) |
 
 ---
 
@@ -47,7 +47,6 @@ Login : [**lperroti**](https://profile.intra.42.fr/users/lperroti)
 | :--- | :--- | :---: | :---: |
 | music-room | Web | 196h | 2–4 |
 | hypertube | Web | 196h | 2–4 |
-| ft_linear_regression | IA | 70h | 1 |
 | dslr | IA | 98h | 2 |
 | multilayer-perceptron | IA | 98h | 1 |
 | total-perspective-vortex | IA | 98h | 1 |
@@ -55,7 +54,7 @@ Login : [**lperroti**](https://profile.intra.42.fr/users/lperroti)
 | gomoku | IA | 196h | 2 |
 | expert-system | IA | 98h | 2 |
 | kfs-2 | Kernel | 294h | 2 |
-| **Total** | | **1638h** | |
+| **Total** | | **1568h** | |
 
 *Heures estimées : prévisions données par 42. Équipe : nombre de personnes pour valider le projet.*
 
